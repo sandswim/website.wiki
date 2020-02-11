@@ -1,5 +1,3 @@
-# Adding a new file to the website
-
 1. Go to https://github.com/sandswim/website
 
 2. Sign in
