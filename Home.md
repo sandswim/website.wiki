@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+See the other wiki pages linked to on the right.
