@@ -34,6 +34,7 @@
 11. Commit changes
     * Of the file you just edited
     * The preview (no style) of the page you edited will be visible
+    * Note that the file link won't work from this preview
 
 12. Go to https://sandswim.com.au and test the link
 
