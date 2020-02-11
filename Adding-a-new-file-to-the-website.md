@@ -1,0 +1,40 @@
+# Adding a new file to the website
+
+1. Go to https://github.com/sandswim/website
+
+2. Sign in
+    * Top right
+    * Use Sandswim's main email address & password
+
+3. Upload the file
+
+4. Enter the "files" folder
+    * just click the "files" link within the website content listing
+
+5. Enter the appropriate subfolder
+    * meets1920, reports, results
+
+6. Click on the "Upload files" button
+    * Top right
+    * Ensure you've named the file according to precedent! See previous files.
+
+7. Link to the file
+
+8. Go to the page you want to link to the file from
+    * e.g. Results
+    * Page files are all in the "pages" folder of the website
+
+9. Click the edit icon
+    * Pencil icon, top right
+
+10. Copy, paste & alter a previous link
+    * All file links are something like this: [name](files/results/file.pdf) where the link name is in [] and the path to the file is in ()
+    * If you can't remember your file's name, open up the folder in another browser tab and check
+
+11. Commit changes
+    * Of the file you just edited
+    * The preview (no style) of the page you edited will be visible
+
+12. Go to https://sandswim.com.au and test the link
+
+	
