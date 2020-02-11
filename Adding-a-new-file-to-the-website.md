@@ -35,6 +35,6 @@
     * Note that the file link won't work from this preview
 
 12. Go to https://sandswim.com.au and test the link
-    * It may take up to 10min for the change to appear on the website
+    * It may take up to 1min for the change to appear on the website. Usually only seconds
 
 	
