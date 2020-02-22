@@ -1,13 +1,16 @@
+0. Name the file on your desktop according to the relevant convention
+  * e.g. "ClubNight-2020-02-23.pdf"
+
 1. Go to https://github.com/sandswim/website
 
 2. Sign in
     * Top right
     * Use Sandswim's main email address & password
 
-3. Upload the file
-
-4. Enter the "files" folder
+3. Enter the folder that you want to upload the file to, e.g. "files" folder
     * just click the "files" link within the website content listing
+
+4. Upload the file
 
 5. Enter the appropriate subfolder
     * meets1920, reports, results
